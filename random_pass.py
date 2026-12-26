@@ -1,8 +1,9 @@
 import random
 charectors = "-+abdgkjdfijgh348753465kmbfw7ryhb548/*/*/gnjgh7rbhjbfert874hjbdbf+9-/*-/-riuerwy76431````"
-length= int(input("Enter length"))
+length= int(input("Enter length--->"))
+
 password = ""
-224
+
 for i in range (length):
 
     password += random.choice(charectors)
